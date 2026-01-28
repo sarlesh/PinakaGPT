@@ -1,0 +1,6 @@
+Flask
+openai
+sentence-transformers
+scikit-learn
+numpy
+foundry-local-sdk
